@@ -1,7 +1,7 @@
 # Välkommen till key-management-system wiki!
 
 - **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning, budhet ..) (_Projektledare_), se länk
-- **Vision** (_Kundansvarig_), se länk
+- [**Vision** Nicole Wijkman](https://github.com/Kalle-Elmdahl/key-management-system/wiki/1-Vision)
 - **Krav** (_Kundansvarig_), se länk
 - **Arkitektur** (_Arkitekt_), se länk
 - **Design-Utveckling-Implementation-Drift** (_Utvecklingsansvarig_), se länk
